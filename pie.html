@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pie chart · PathaSathi five-year projection</title>
+<meta name="description" content="Animated pie of the PathaSathi five-year projection: four slices, for active users, paid merchants, revenue and total costs, swell year by year towards their Year 5 level.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pie chart · PathaSathi five-year projection">
+<meta property="og:description" content="Animated pie of the PathaSathi five-year projection: four slices, for active users, paid merchants, revenue and total costs, swell year by year towards their Year 5 level.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="wrap" id="host">
+  <header class="hd">
+    <a class="brand" href="./">PathaSathi <span>five-year projection</span></a>
+    <nav class="nav" aria-label="Charts"><a class="pill" href="bars.html">Bar chart</a><a class="pill" href="pie.html" aria-current="page">Pie chart</a></nav>
+  </header>
+  <main>
+    <h1 class="sr">Pie chart of the five-year projection</h1>
+    <div class="ctl">
+      <div class="years" role="group" aria-label="Year shown" id="years"></div>
+      <p class="period" id="period"></p>
+      <button class="pill" id="play" type="button" aria-label="Pause the animation">Pause</button>
+    </div>
+    <div class="stage card" id="stage">
+      <div class="side left">
+        <div class="m" data-k="users"><p class="mn"><i style="background:var(--users)"></i>Active users</p><p class="mv" id="v-users"></p><p class="mg" id="g-users"></p></div>
+        <div class="m" data-k="merchants"><p class="mn"><i style="background:var(--merchants)"></i>Paid merchants</p><p class="mv" id="v-merchants"></p><p class="mg" id="g-merchants"></p></div>
+      </div>
+      <div class="chart">
+        <svg viewBox="0 0 400 400" role="img" aria-label="Four slices, one for each measure, growing to a dashed ring that marks their Year 5 level">
+          <line class="axisline" x1="200" y1="22" x2="200" y2="378"></line><line class="axisline" x1="22" y1="200" x2="378" y2="200"></line>
+          <path class="w" data-k="users" style="fill:var(--users)" tabindex="0"></path>
+          <path class="w" data-k="revenue" style="fill:var(--revenue)" tabindex="0"></path>
+          <path class="w" data-k="costs" style="fill:var(--costs)" tabindex="0"></path>
+          <path class="w" data-k="merchants" style="fill:var(--merchants)" tabindex="0"></path>
+          <circle class="ring" cx="200" cy="200" r="178"></circle>
+        </svg>
+      </div>
+      <div class="side right">
+        <div class="m" data-k="revenue"><p class="mn"><i style="background:var(--revenue)"></i>Revenue</p><p class="mv" id="v-revenue"></p><p class="mg" id="g-revenue"></p></div>
+        <div class="m" data-k="costs"><p class="mn"><i style="background:var(--costs)"></i>Total costs</p><p class="mv" id="v-costs"></p><p class="mg" id="g-costs"></p></div>
+      </div>
+    </div>
+    <p class="keyline"><b id="ebitda"></b> · Each slice grows to the dashed ring, its own Year 5 level</p>
+    <div class="tip" id="tip" role="status" hidden></div>
+    <div class="sr"><table id="table"><caption>PathaSathi five-year projection, realistic case</caption></table></div>
+  </main>
+  <p class="ft">Realistic case of the PathaSathi investor model · Year 1 = Q3 2027 – Q2 2028 · Projections, not results</p>
+</div>
+<script src="assets/data.js"></script>
+<script src="assets/pie.js"></script>
+</body>
+</html>

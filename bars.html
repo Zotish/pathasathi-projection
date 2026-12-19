@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bar chart · PathaSathi five-year projection</title>
+<meta name="description" content="Bar charts of the PathaSathi five-year projection: revenue and total costs, active users and paid merchants by year. Point at a year to see its figures.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bar chart · PathaSathi five-year projection">
+<meta property="og:description" content="Bar charts of the PathaSathi five-year projection: revenue and total costs, active users and paid merchants by year. Point at a year to see its figures.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="wrap" id="host">
+  <header class="hd">
+    <a class="brand" href="./">PathaSathi <span>five-year projection</span></a>
+    <nav class="nav" aria-label="Charts"><a class="pill" href="bars.html" aria-current="page">Bar chart</a><a class="pill" href="pie.html">Pie chart</a></nav>
+  </header>
+  <main>
+    <h1 class="sr">Bar chart of the five-year projection</h1>
+    <div class="panels" id="panels">
+      <section class="panel card money" aria-labelledby="t-money">
+        <div class="ph"><h2 id="t-money">Revenue and total costs (US$)</h2>
+          <div class="legend"><span class="key"><span class="sw"></span>Revenue</span><span class="key"><span class="sw n"></span>Total costs</span></div></div>
+        <div class="plot" data-kind="money"></div>
+      </section>
+      <section class="panel card" aria-labelledby="t-users">
+        <div class="ph"><h2 id="t-users">Active users</h2></div>
+        <div class="plot" data-kind="users"></div>
+      </section>
+      <section class="panel card" aria-labelledby="t-shops">
+        <div class="ph"><h2 id="t-shops">Paid merchants</h2></div>
+        <div class="plot" data-kind="merchants"></div>
+      </section>
+    </div>
+    <div class="tip" id="tip" role="status" aria-live="polite" hidden></div>
+    <div class="sr"><table id="table"><caption>PathaSathi five-year projection, realistic case</caption></table></div>
+  </main>
+  <p class="ft">Realistic case of the PathaSathi investor model · Year 1 = Q3 2027 – Q2 2028 · Projections, not results</p>
+</div>
+<script src="assets/data.js"></script>
+<script src="assets/bars.js"></script>
+</body>
+</html>
