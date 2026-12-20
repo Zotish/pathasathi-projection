@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revenue &amp; costs · PathaSathi five-year projection</title>
+<meta name="description" content="Pie of the PathaSathi five-year projection: revenue and costs by group for each year. Point at a slice to see the lines it is made of.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Revenue &amp; costs · PathaSathi five-year projection">
+<meta property="og:description" content="Pie of the PathaSathi five-year projection: revenue and costs by group for each year. Point at a slice to see the lines it is made of.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="wrap" id="host">
+  <header class="hd">
+    <a class="brand" href="./">PathaSathi <span>five-year projection</span></a>
+    <nav class="nav" aria-label="Charts"><a class="pill" href="bars.html">Bar chart</a><a class="pill" href="pie.html">Pie chart</a><a class="pill" href="revenue-costs.html" aria-current="page">Revenue &amp; costs</a></nav>
+  </header>
+  <main>
+    <h1 class="sr">Revenue and costs by group, Year 1 to Year 5</h1>
+    <div class="ctl mixctl">
+      <div class="seg" role="group" aria-label="Show">
+        <button class="pill view" type="button" data-view="Revenue" aria-pressed="true">Revenue</button>
+        <button class="pill view" type="button" data-view="Costs" aria-pressed="false">Costs</button>
+      </div>
+      <div class="years" role="group" aria-label="Year shown" id="years"></div>
+      <button class="pill" id="play" type="button" aria-label="Play from Year 1">Play</button>
+    </div>
+    <section class="mix card" id="stage" aria-label="Pie chart">
+      <div class="donut">
+        <svg viewBox="0 0 400 400" role="img" id="pie"><g id="slices"></g></svg>
+        <div class="ctr" aria-hidden="true"><p class="cl" id="c-label"></p><p class="cv" id="c-value"></p><p class="cp" id="c-period"></p></div>
+      </div>
+      <div class="mixside">
+        <h2 class="mixh"><span id="l-title"></span><span id="l-year"></span></h2>
+        <ul class="mixlist" id="legend"></ul>
+      </div>
+    </section>
+    <section class="kpis card" aria-label="Users, merchants and profit">
+      <div><p class="kl">Active users</p><p class="kv" id="k-users"></p><p class="ks end"></p></div>
+      <div><p class="kl">Paying users</p><p class="kv" id="k-paying"></p><p class="ks end"></p></div>
+      <div><p class="kl">Paid merchants</p><p class="kv" id="k-merchants"></p><p class="ks end"></p></div>
+      <div><p class="kl">Revenue</p><p class="kv" id="k-revenue"></p></div>
+      <div><p class="kl">Total costs</p><p class="kv" id="k-costs"></p></div>
+      <div><p class="kl">EBITDA</p><p class="kv" id="k-ebitda"></p><p class="ks" id="k-margin"></p></div>
+    </section>
+    <details class="more" id="tables">
+      <summary>All years as a table</summary>
+      <h2 id="t-rev">Revenue by group (US$)</h2>
+      <div class="tablewrap card" tabindex="0" role="region" aria-labelledby="t-rev"><table class="data wide" id="table-Revenue"></table></div>
+      <h2 id="t-cost">Costs by group (US$)</h2>
+      <div class="tablewrap card" tabindex="0" role="region" aria-labelledby="t-cost"><table class="data wide" id="table-Costs"></table></div>
+      <h2 id="t-more">Users, merchants and profit</h2>
+      <div class="tablewrap card" tabindex="0" role="region" aria-labelledby="t-more"><table class="data wide" id="table-kpi"></table></div>
+    </details>
+    <div class="tip mixtip" id="tip" role="status" hidden></div>
+  </main>
+</div>
+<script src="assets/data.js"></script>
+<script src="assets/mix-data.js"></script>
+<script src="assets/mix.js"></script>
+</body>
+</html>
