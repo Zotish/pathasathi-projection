@@ -43,7 +43,7 @@
     const row = (name, value, color) => { const dt = el('dt'); if (color) { const sw = el('i'); sw.style.background = color; dt.append(sw); } dt.append(name); dl.append(dt, el('dd', '', value)); };
     row('Active users', int(r.users)); row('Paid merchants', int(r.merchants));
     dl.append(el('div', 'sep'));
-    row('Revenue', usd(r.revenue), 'var(--revenue)'); row('Total costs', usd(r.costs), 'var(--neutral)'); row('EBITDA', usd(r.revenue - r.costs));
+    row('Revenue', usd(r.revenue), 'var(--revenue)'); row('Total costs', usd(r.costs), 'var(--neutral)'); row('EBITDA', usd(r.ebitda));
     tip.append(ty, dl);
   }
   function show(i, x, y) {
