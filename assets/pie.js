@@ -23,7 +23,6 @@
       document.querySelector('.w[data-k="' + k + '"]').setAttribute('d', 'M' + C + ' ' + C + 'L' + p(a0) + 'A' + r.toFixed(2) + ' ' + r.toFixed(2) + ' 0 0 1 ' + p(a1) + 'Z');
       $('v-' + k).textContent = fmt(k, shown[k]);
     }
-    $('ebitda').textContent = 'EBITDA ' + usd(Math.round(shown.revenue) - Math.round(shown.costs));
   }
   function frame(now) {
     if (!tween) return;
